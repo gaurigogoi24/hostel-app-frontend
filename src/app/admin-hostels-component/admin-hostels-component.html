@@ -1,0 +1,45 @@
+<div class="hostel-wrapper">
+
+  <!-- LEFT: ADD HOSTEL FORM -->
+  <div class="left-section">
+    <div class="form-card">
+      <h2>Add Hostel</h2>
+
+      <div class="form-group">
+        <label>Hostel Name</label>
+        <input type="text" [(ngModel)]="hostelName" placeholder="Enter hostel name">
+      </div>
+
+      <div class="form-group">
+        <label>Capacity</label>
+        <input type="number" [(ngModel)]="capacity" placeholder="Enter capacity">
+      </div>
+
+      <button (click)="addHostel()">Add Hostel</button>
+    </div>
+  </div>
+
+  <!-- RIGHT: HOSTELS LIST -->
+  <div class="right-section">
+    <h2>Hostels List</h2>
+
+    <div class="list-card">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Capacity</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let h of hostels">
+            <td>{{ h.name }}</td>
+            <td>{{ h.capacity }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,34 @@
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+button {
+  background: #0d6efd;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b5ed7;
+}
+
+.error {
+  background: #ffe5e5;
+  color: #b30000;
+  padding: 8px;
+  border-left: 4px solid #b30000;
+  margin-bottom: 10px;
+}
+
+.login-link {
+  margin-top: 15px;
+  text-align: center;
+}

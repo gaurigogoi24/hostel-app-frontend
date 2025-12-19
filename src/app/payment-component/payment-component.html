@@ -1,0 +1,48 @@
+<div class="payment-wrapper">
+
+  <!-- LEFT SIDE: QR SECTION -->
+  <div class="left-section">
+    <div class="qr-card">
+      <h3>Scan to Pay</h3>
+
+      <img src="assets/qrcode.png" class="qr-image" alt="QR Code">
+
+      <p class="qr-text">
+        Scan the QR using any UPI app.<br>
+        After paying, enter your transaction details<br>
+        in the form on the right.
+      </p>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE: PAYMENT FORM -->
+  <div class="right-section">
+    <h2>Submit Payment Details</h2>
+
+    <div class="form-card">
+
+      <div class="form-group">
+        <label>Transaction ID</label>
+        <input type="text" [(ngModel)]="transactionId" placeholder="Enter transaction ID">
+      </div>
+
+      <div class="form-group">
+        <label>UTR Number</label>
+        <input type="text" [(ngModel)]="utr" placeholder="Enter UTR number">
+      </div>
+
+      <div class="form-group">
+        <label>Payment Date</label>
+        <input type="date" [(ngModel)]="date">
+      </div>
+
+      <div class="form-group">
+        <label>Payment Time</label>
+        <input type="time" [(ngModel)]="time">
+      </div>
+
+      <button (click)="submitPayment()">Submit Payment</button>
+    </div>
+  </div>
+
+</div>

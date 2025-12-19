@@ -1,0 +1,115 @@
+.app-card {
+  background: rgba(255,255,255,0.2);
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.badge.pending { background: #ffc107; }
+.badge.approved { background: #28a745; }
+.badge.rejected { background: #dc3545; }
+
+.room-select {
+  margin: 15px 0;
+}
+
+.room-select select {
+  width: 150px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.app-actions {
+  display: flex;
+  gap: 10px;
+}
+
+button.danger {
+  background: #dc3545 !important;
+}
+/* GRID CONTAINER */
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 30px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* CARD STYLING */
+.app-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  padding: 20px 25px;
+  border-radius: 18px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  transition: 0.25s;
+}
+
+.app-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* STATUS BADGES */
+.status-badge {
+  padding: 6px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: white;
+}
+
+.status-approved { background: #2ecc71; }
+.status-rejected { background: #e74c3c; }
+.status-pending  { background: #f1c40f; color: black; }
+
+/* APPROVE/REJECT BUTTONS */
+button {
+  margin-right: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+button.approve {
+  background: #27ae60;
+  color: white;
+}
+
+button.reject {
+  background: #c0392b;
+  color: white;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 1100px) {
+  .applications-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .applications-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

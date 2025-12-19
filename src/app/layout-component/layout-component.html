@@ -1,0 +1,15 @@
+<app-navbar-component></app-navbar-component>
+
+<div class="layout-container">
+
+  <!-- Detect role -->
+  <sidebar-student *ngIf="role === 'STUDENT'"></sidebar-student>
+  <sidebar-admin *ngIf="role === 'ADMIN'"></sidebar-admin>
+
+  <div class="content">
+    <router-outlet></router-outlet>
+  </div>
+
+</div>
+
+<app-toast></app-toast>

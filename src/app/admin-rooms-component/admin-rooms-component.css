@@ -1,0 +1,106 @@
+/* PAGE WRAPPER – LEFT/RIGHT FLEXBOX */
+.rooms-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  padding-top: 40px;
+  width: 100%;
+  color: white;
+}
+
+/* LEFT SIDE */
+.left-section {
+  width: 340px;
+  text-align: center;
+}
+
+/* RIGHT SIDE */
+.right-section {
+  width: 600px;
+  text-align: center;
+}
+
+/* Titles */
+h2 {
+  text-shadow: 0 2px 6px rgba(0,0,0,0.35);
+  margin-bottom: 20px;
+}
+
+/* FORM CARD */
+.form-card {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 30px 25px;
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+
+/* FORM ITEMS */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* FIXED INPUT FIELD — Clean, aligned, rounded */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.9);
+  font-size: 15px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #0d6efd, #1e7cff);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* TABLE */
+.glass-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.15);
+  border-radius: 16px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.glass-table th,
+.glass-table td {
+  padding: 14px;
+  color: white;
+}
+
+.glass-table th {
+  background: rgba(255,255,255,0.2);
+  font-weight: 600;
+}
+
+.glass-table tr:nth-child(even) {
+  background: rgba(255,255,255,0.1);
+}

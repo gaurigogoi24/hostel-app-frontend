@@ -1,0 +1,47 @@
+.dashboard-container {
+  width: 100%;
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.dashboard-container h2 {
+  font-size: 28px;
+  margin-bottom: 45px;
+  font-weight: 600;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.card-row {
+  display: flex;
+  gap: 30px;
+}
+
+.dash-card {
+  width: 220px;
+  height: 160px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  color: white;
+  font-size: 17px;
+  transition: all 0.25s;
+}
+
+.dash-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255,255,255,0.28);
+}

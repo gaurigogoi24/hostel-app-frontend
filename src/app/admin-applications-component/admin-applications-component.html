@@ -1,0 +1,34 @@
+<h2 style="color: whitesmoke; margin-left: 30px;">Room Applications</h2>
+
+<div class="page-card ">
+  
+  <div class="applications-grid">
+  <div *ngFor="let a of applications" class="app-card">
+
+    <div class="app-header">
+      <span class="title">{{ a.student.user.name }}</span>
+      <span class="badge" [ngClass]="a.status.toLowerCase()">{{ a.status }}</span>
+    </div>
+
+    <div class="app-body">
+      <div><strong>Hostel:</strong> {{ a.hostel.name }}</div>
+      <div><strong>Requested:</strong> Room assignment needed</div>
+    </div>
+
+    <!-- ROOM DROPDOWN -->
+    <div class="room-select">
+      <label>Select Room</label>
+      <select [(ngModel)]="selectedRoom[a.applicationId]">
+        <option value="" disabled selected >Select room &nbsp; &nbsp;</option>
+        <option style="margin-left:10px" *ngFor="let r of rooms" [value]="r">{{ r }}</option>
+      </select>
+    </div>
+
+    <div class="app-actions">
+      <button (click)="approve(a.applicationId)">Approve</button>
+      <button class="danger" (click)="reject(a.applicationId)">Reject</button>
+    </div>
+
+  </div>
+  </div>
+</div>

@@ -1,0 +1,58 @@
+<div class="rooms-wrapper">
+
+  <!-- LEFT SIDE: FORM -->
+  <div class="left-section">
+    <h2>Add Room</h2>
+
+    <div class="form-card">
+
+      <div class="form-group">
+        <label>Select Hostel</label>
+        <select [(ngModel)]="selectedHostelId">
+          <option value="" disabled>Select hostel...</option>
+          <option *ngFor="let h of hostels" [value]="h.hostelId">
+            {{ h.name }}
+          </option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Room Number</label>
+        <input style="width: 260px;" type="text" [(ngModel)]="roomNumber" placeholder="Enter room number">
+      </div>
+
+      <div class="form-group">
+        <label>Capacity</label>
+        <input style="width: 260px;" type="number" [(ngModel)]="capacity" placeholder="Enter capacity">
+      </div>
+
+      <button (click)="addRoom()">Add Room</button>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE: TABLE -->
+  <div class="right-section">
+
+    <h2>Rooms List</h2>
+
+    <table class="glass-table">
+      <thead>
+        <tr>
+          <th>Hostel</th>
+          <th>Room Number</th>
+          <th>Occupied</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let r of rooms">
+          <td>{{ r.hostel?.name }}</td>
+          <td>{{ r.roomNumber }}</td>
+          <td>{{ r.occupied ? 'Yes' : 'No' }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</div>

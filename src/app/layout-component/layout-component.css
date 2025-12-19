@@ -1,0 +1,25 @@
+/* This sets layout side-by-side */
+.layout-container {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 60px);   /* 60px = navbar height */
+}
+
+/* Sidebar ALWAYS takes full height */
+sidebar-student,
+sidebar-admin {
+  width: 230px;
+  height: 100%;
+  display: block;
+}
+
+/* Page content properly centers dashboard */
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;          /* Avoid pushing content down */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* Centers the dashboard vertically */
+  align-items: center;       /* Centers horizontally */
+}

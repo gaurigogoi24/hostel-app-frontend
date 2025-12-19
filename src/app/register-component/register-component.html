@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>Create Account</h2>
+
+  <div class="error" *ngIf="message">{{ message }}</div>
+
+  <input type="text" placeholder="Full Name" [(ngModel)]="name">
+  <input type="email" placeholder="Email" [(ngModel)]="email">
+  <input type="text" placeholder="Phone" [(ngModel)]="phone">
+  <input type="password" placeholder="Password" [(ngModel)]="password">
+
+  <h3>Academic Info</h3>
+  <input type="text" placeholder="Course (e.g. B.Tech)" [(ngModel)]="course">
+  <input type="number" placeholder="Year (1-4)" [(ngModel)]="year">
+
+  <button (click)="register()">Register</button>
+
+  <p class="login-link">
+    Already registered?  
+    <a routerLink="/login">Login here</a>
+  </p>
+</div>

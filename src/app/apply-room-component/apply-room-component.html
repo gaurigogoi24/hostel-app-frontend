@@ -1,0 +1,19 @@
+<div class="apply-container">
+
+  <div class="apply-card">
+
+    <h2>Apply for Hostel Room</h2>
+
+    <div class="form-group">
+      <label>Select Hostel</label>
+      <select [(ngModel)]="selectedHostel">
+        <option value="0" disabled selected>Select hostel...</option>
+        <option *ngFor="let h of hostels" [value]="h.hostelId">{{ h.name }}</option>
+      </select>
+    </div>
+
+    <button (click)="apply()">Submit Application</button>
+
+  </div>
+
+</div>
